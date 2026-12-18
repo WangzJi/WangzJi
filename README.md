@@ -16,12 +16,7 @@ Away from the keyboard, you'll usually find me sailing, boxing, practicing tai c
 - **Alibaba Nacos** — SPI plugin architecture & cluster state sync ([#14082](https://github.com/alibaba/nacos/pull/14082), [#14101](https://github.com/alibaba/nacos/pull/14101), [#14117](https://github.com/alibaba/nacos/pull/14117)), end-to-end OIDC/OAuth2 SSO ([#14527](https://github.com/alibaba/nacos/pull/14527), [#14912](https://github.com/alibaba/nacos/pull/14912)), MCP registry support ([#13667](https://github.com/alibaba/nacos/pull/13667))
 - **Go & AI Ecosystem** — Goroutine/FD and `*sql.Rows` leak fixes in [Dubbo-Go](https://github.com/apache/dubbo-go/pull/3023) & [Seata-Go](https://github.com/apache/incubator-seata-go/pull/989); V2 API & prompt tooling in [DB-GPT](https://github.com/eosphoros-ai/DB-GPT/pull/2726) ([#2848](https://github.com/eosphoros-ai/DB-GPT/pull/2848))
 
----
-
-Notes & writing at [wangzji.github.io](https://wangzji.github.io).
-
-<details open>
-<summary>Recent activity</summary>
+### Recent Activity
 
 <!--START_SECTION:activity-->
 1. 🎉 Merged PR [#8379](https://github.com/apache/incubator-seata/pull/8379) in [apache/incubator-seata](https://github.com/apache/incubator-seata)
@@ -31,4 +26,6 @@ Notes & writing at [wangzji.github.io](https://wangzji.github.io).
 5. ❗ Opened issue [#55849](https://github.com/stablyai/orca/issues/55849) in [stablyai/orca](https://github.com/stablyai/orca)
 <!--END_SECTION:activity-->
 
-</details>
+---
+
+Notes & writing at [wangzji.github.io](https://wangzji.github.io).
