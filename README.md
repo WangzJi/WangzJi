@@ -18,6 +18,12 @@ Away from the keyboard, you'll usually find me sailing, boxing, practicing tai c
 
 ### Recent Activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/youcai-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/youcai-light.png" />
+  <img align="right" alt="有财 · 2018" src="./assets/youcai-light.png" width="175" />
+</picture>
+
 <!--START_SECTION:activity-->
 1. 🎉 Merged PR [#8379](https://github.com/apache/incubator-seata/pull/8379) in [apache/incubator-seata](https://github.com/apache/incubator-seata)
 2. 🗣 Commented on [#8379](https://github.com/apache/incubator-seata/pull/8379#issuecomment-7727089163) in [apache/incubator-seata](https://github.com/apache/incubator-seata)
@@ -25,6 +31,8 @@ Away from the keyboard, you'll usually find me sailing, boxing, practicing tai c
 4. 🗣 Commented on [#55849](https://github.com/stablyai/orca/issues/55849#issuecomment-7377036026) in [stablyai/orca](https://github.com/stablyai/orca)
 5. ❗ Opened issue [#55849](https://github.com/stablyai/orca/issues/55849) in [stablyai/orca](https://github.com/stablyai/orca)
 <!--END_SECTION:activity-->
+
+<br clear="right" />
 
 ---
 
