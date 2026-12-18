@@ -32,6 +32,12 @@ Away from the keyboard, you'll usually find me sailing, boxing, practicing tai c
 5. ❗ Opened issue [#55849](https://github.com/stablyai/orca/issues/55849) in [stablyai/orca](https://github.com/stablyai/orca)
 <!--END_SECTION:activity-->
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/motto-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/motto-light.png" />
+  <img alt="what you need is not strength, but passion" src="./assets/motto-light.png" width="305" />
+</picture>
+
 <br clear="right" />
 
 ---
