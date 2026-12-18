@@ -20,7 +20,7 @@ Away from the keyboard, you'll usually find me sailing, boxing, practicing tai c
 
 Notes & writing at [wangzji.github.io](https://wangzji.github.io).
 
-<details>
+<details open>
 <summary>Recent activity</summary>
 
 <!--START_SECTION:activity-->
