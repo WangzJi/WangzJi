@@ -20,7 +20,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          MAX_LINES: 10
+          MAX_LINES: 5
 
       - uses: stefanzweifel/git-auto-commit-action@v4
         env:
