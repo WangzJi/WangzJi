@@ -4,9 +4,7 @@
   <img alt="Eric Wang" src="./assets/header-light.svg" width="720" />
 </picture>
 
-Hi, I'm Eric Wang, a backend engineer based in Beijing.
-
-I spend most of my time working on distributed systems and cloud-native middleware. I'm a Committer at [Apache Seata](https://github.com/apache/incubator-seata) and [Alibaba Nacos](https://github.com/alibaba/nacos), focusing on transaction protocols, plugin architecture, authentication, and release reliability. Outside Java, I also contribute to Go and AI engineering projects including [Dubbo-Go](https://github.com/apache/dubbo-go), [Seata-Go](https://github.com/apache/incubator-seata-go), and [DB-GPT](https://github.com/eosphoros-ai/DB-GPT).
+Backend engineer focused on distributed systems and cloud-native middleware. As a Committer at [Apache Seata](https://github.com/apache/incubator-seata) (incubating) and [Alibaba Nacos](https://github.com/alibaba/nacos), I spend most of my time on transaction protocols, plugin architecture, authentication, and release reliability. Outside Java, I also contribute to Go and AI engineering projects including [Dubbo-Go](https://github.com/apache/dubbo-go), [Seata-Go](https://github.com/apache/incubator-seata-go), and [DB-GPT](https://github.com/eosphoros-ai/DB-GPT).
 
 Away from the keyboard, you'll usually find me sailing, boxing, practicing tai chi, cycling, or over a game of chess.
 
